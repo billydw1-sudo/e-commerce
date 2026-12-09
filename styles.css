@@ -72,7 +72,7 @@ button:active {
 }
 
 .container {
-  padding: 56 px 0;
+  padding: 56px 0;
 }
 .row {
   width: 100%;
@@ -178,7 +178,7 @@ li {
   opacity: 1;
 }
 .menu--open {
-  max-height: 100 vh;
+  max-height: 100vh;
   overflow-y: hidden;
 }
 
@@ -231,7 +231,7 @@ li {
 }
 
 #landing {
-  background-color: rbga(115, 66, 214, 0.1);
+  background-color: rgba(115, 66, 214, 0.1);
   min-height: 100vh;
 }
 
@@ -483,14 +483,14 @@ footer {
   width: 0;
   height: 2px;
   background-color: currentColor;
-  transform: tranlateX(-50%);
+  transform: translateX(-50%);
   transition: width 300ms ease;
 }
 
 .footer__link:hover {
   text-decoration: none;
 }
-.footer__link::after:hover::after {
+.footer__link:hover::after {
   width: 76%;
 }
 
@@ -516,7 +516,7 @@ RESPONSIVE TABLETS
   button {
     font-size: 18px;
   }
-  .header__desription {
+  .header__description {
     padding: 0 24px;
   }
   .book {
@@ -542,7 +542,7 @@ RESPONSIVENESS PHONES
     width: 100%;
   }
 
-  .highlihgt:not(:last-child) {
+  .highlight:not(:last-child) {
     margin-bottom: 24px;
   }
 }
